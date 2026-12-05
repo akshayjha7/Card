@@ -4,7 +4,7 @@ import { CiHeart } from "react-icons/ci";
 
 const UserCard = ({ name, role, likeCount, commentCount, shareCount }) => {
     return (
-        <div className='w-[20rem] h-[30rem] bg-amber-500 rounded-xl overflow-hidden shadow-lg shadow-black '>
+        <div className='w-[20rem] h-[30rem] bg-amber-500 rounded-xl overflow-hidden shadow-lg shadow-black mb-[1rem]'>
 
             {/* Top part */}
             <div className='relative  w-full h-[10rem] bg-orange-600'>
