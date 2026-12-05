@@ -1,16 +1,61 @@
-# React + Vite
+Social Media Profile Cards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Social Media Profile Cards UI built using React.js and Tailwind CSS.
 
-Currently, two official plugins are available:
+This project displays stylish profile cards with sample user details, social media icons, Follow and Subscribe buttons, and engagement statistics.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✨ Features
+Responsive profile card layout
+Sample user profiles with images and designations
+Social media icons
+Follow and Subscribe buttons (UI only)
+Like, comment, and share statistics (demo data)
+Attractive orange and yellow color theme
+Clean and modern UI
+🛠️ Tech Stack
+React.js
+Tailwind CSS
+JavaScript
+HTML5
+🚀 Getting Started
 
-## React Compiler
+Follow these steps to run the project locally.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone the Repository
+bash
+git clone YOUR_REPOSITORY_URL
 
-## Expanding the ESLint configuration
+2. Navigate to the Project Folder
+bash
+cd YOUR_PROJECT_FOLDER
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Install Dependencies
+bash
+npm install
+
+4. Start the Development Server
+bash
+npm run dev
+
+
+Open the local URL shown in your terminal to view the project.
+
+📌 Note
+
+This is a small frontend practice project.
+
+All profile names and designations are sample data used for demonstration purposes.
+Engagement statistics are dummy values.
+Follow and Subscribe buttons are currently UI elements only and do not perform any actions.
+No backend or database integration is included.
+🎯 Purpose
+
+The purpose of this project is to practice React.js components, Tailwind CSS styling, and responsive UI development.
+
+👨‍💻 Author
+
+Created as a personal frontend practice project.
+
+📄 License
+
+This project is open-source and available for learning and personal use.
